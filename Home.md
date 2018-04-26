@@ -11,3 +11,4 @@ Highlights and special features of our project include a simple application UI, 
 
 ### Contents
 1. [Installation and Setup](https://github.com/priyakapadia/Vobot/wiki/Installation-and-Setup)
+2. [Android Application](https://github.com/priyakapadia/Vobot/wiki/Android-Application)
