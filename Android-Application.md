@@ -5,8 +5,8 @@ The Android Application has several key functionalities.
 2. [Learning Session](https://github.com/priyakapadia/Vobot/wiki/Android-Application#learning-session)
 3. [Scoring Words](https://github.com/priyakapadia/Vobot/wiki/Android-Application#scoring-words)
 4. [Storing a Child's Progress in the Database](https://github.com/priyakapadia/Vobot/wiki/Android-Application#storing-a-childs-progress-in-the-database)
-5. [Changing Settings for WowWee CHiP]{https://github.com/priyakapadia/Vobot/wiki/Android-Application#changing-settings-for-wowwee-chip}
-6. [Displaying a Child's Progress in the Graphs Page]{https://github.com/priyakapadia/Vobot/wiki/Android-Application#displaying-a-childs-progress-in-the-graphs-page}
+5. [Changing Settings for WowWee CHiP](https://github.com/priyakapadia/Vobot/wiki/Android-Application#changing-settings-for-wowwee-chip)
+6. [Displaying a Child's Progress in the Graphs Page](https://github.com/priyakapadia/Vobot/wiki/Android-Application#displaying-a-childs-progress-in-the-graphs-page)
 
 ***
 ### Connecting to WowWee CHiP
