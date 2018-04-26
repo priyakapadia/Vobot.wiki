@@ -32,4 +32,4 @@ Database schema
 Per word
 Dynamically sizes to show scores per session
 
-## Changing Settings for WowWee CHiP
+### Changing Settings for WowWee CHiP
