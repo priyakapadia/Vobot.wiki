@@ -32,7 +32,7 @@ A child's information is stored using the parent's phone number. All communicati
 
 ### Changing Settings for WowWee CHiP
 
-This page contains different settings for the Chip Robot. It shows: Detect Battery, Get Volume, Set Volume, Get Eye Brightness, Set Eye Brightness and Force Sleep. Detect battery shows the current battery of the robot. The volume settings allows you to modify the volume coming from the robot (any number from 0-11). The eye brightness settings allow you to modify the eye color of the robot (any number from 0-255). Force sleep shuts down the robot, making it unusable until it is turned off and on again. 
+This page contains different settings for the Chip Robot. It shows: Back button, Detect Battery, Get Volume, Set Volume, Get Eye Brightness, Set Eye Brightness and Force Sleep. The back button returns the user to the menu page. Detect battery shows the current battery of the robot. The volume settings allows you to modify the volume coming from the robot (any number from 0-11). The eye brightness settings allow you to modify the eye color of the robot (any number from 0-255). Force sleep shuts down the robot, making it unusable until it is turned off and on again. 
 
 ### Displaying a Child's Progress in the Graphs Page
 
