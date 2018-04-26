@@ -12,3 +12,13 @@ Highlights and special features of our project include a simple application UI, 
 ### Contents
 1. [Installation and Setup](https://github.com/priyakapadia/Vobot/wiki/Installation-and-Setup)
 2. [Android Application](https://github.com/priyakapadia/Vobot/wiki/Android-Application)
+
+### License
+
+Vobot is available under the Apache License, Version 2.0 license. See the [LICENSE.txt](https://github.com/priyakapadia/Vobot/blob/master/LICENSE) file for more info.
+
+### Purchase Chip
+
+CHIP is available for purchase here: https://wowwee.com/chip
+
+![](https://github.com/priyakapadia/Vobot/blob/master/Images/CHIP.png)
