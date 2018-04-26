@@ -1,9 +1,9 @@
 ## Installation and Setup
 
 There are three components to the project that require setup:
-1. [Android App](https://github.com/priyakapadia/Vobot/wiki/_new#android-app)
-2. [CHiP Robot](https://github.com/priyakapadia/Vobot/wiki/_new#chip-robot)
-3. [Database](https://github.com/priyakapadia/Vobot/wiki/_new#amazon-database)
+1. [Android App](https://github.com/priyakapadia/Vobot/wiki/Installation-and-Setup#android-app)
+2. [CHiP Robot](https://github.com/priyakapadia/Vobot/wiki/Installation-and-Setup#chip-robot)
+3. [Database](https://github.com/priyakapadia/Vobot/wiki/Installation-and-Setup#amazon-database)
 
 ***
 ### Android App
