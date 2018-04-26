@@ -1,13 +1,14 @@
 ## Android Application
 
 The Android Application has several key functionalities.
-1. Connecting to WowWee
-2. Learning Session
-3. Scoring Words
+1. [Connecting to WowWee](https://github.com/priyakapadia/Vobot/wiki/Android-Application#connecting-to-wowwee-chip)
+2. [Learning Session](https://github.com/priyakapadia/Vobot/wiki/Android-Application#learning-session)
+3. [Scoring Words](https://github.com/priyakapadia/Vobot/wiki/Android-Application#scoring-words)
 4. Storing a Child's Progress in the Database
 5. Changing Settings for WowWee CHiP
 6. Displaying a Child's Progress in the Graphs Page
 
+***
 ### Connecting to WowWee CHiP
 
 WowWee CHiP connects to the Android Application using Bluetooth. The application is managed by the MainActivity class, and all other pages stem off as a fragment, thus maintaining connectivity of the robot.
